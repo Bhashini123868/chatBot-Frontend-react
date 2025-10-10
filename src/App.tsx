@@ -1,3 +1,4 @@
+import ChatWidget from "./components/ChatLog";
 
 function App() {
   return (
@@ -5,6 +6,7 @@ function App() {
       <h1 className="text-4xl font-bold text-cyan-400 text-center mb-6 drop-shadow-[0_2px_8px_rgba(34,211,238,0.4)]">
         My Chatbot Application
       </h1>
+      <ChatWidget />
     </div>
   );
 }
